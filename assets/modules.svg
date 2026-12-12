@@ -1,0 +1,32 @@
+<svg width="400" height="183" viewBox="0 0 400 183" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="glow" r=".55" cy=".65">
+      <stop stop-color="#d8e6ff"/><stop offset="1" stop-color="#f5f8ff"/>
+    </radialGradient>
+    <pattern id="dots" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="12" cy="8" r=".82" fill="#9eb2e4" opacity=".38"/></pattern>
+    <linearGradient id="blue" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#759fff"/><stop offset=".45" stop-color="#386bff"/><stop offset="1" stop-color="#1539ef"/>
+    </linearGradient>
+    <linearGradient id="ice" x1=".2" y1="0" x2="1" y2="1">
+      <stop stop-color="#ffffff"/><stop offset="1" stop-color="#dfeaff"/>
+    </linearGradient>
+    <filter id="shade" x="-35%" y="-35%" width="180%" height="200%">
+      <feDropShadow dx="0" dy="9" stdDeviation="8" flood-color="#234dce" flood-opacity=".19"/>
+    </filter>
+    <g id="cube" stroke-linejoin="round" stroke-width="2">
+      <path d="M0-42 40-20 0 3-40-20Z" fill="currentColor" stroke="currentColor"/>
+      <path d="M0 3v44l-40-23v-44Z" fill="url(#blue)" stroke="#3666fb"/>
+      <path d="M0 3v44l40-23v-44Z" fill="#173adc" stroke="#173adc"/>
+      <path d="M-40-20 0 3l40-23M0 3v44m-18-79 39 22v13" stroke="#fff" opacity=".66"/>
+      <path d="m-31 16 11 6" stroke="#eef5ff" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <rect width="400" height="183" fill="url(#glow)"/>
+  <rect width="400" height="183" fill="url(#dots)"/>
+  <path d="m198 45-82 45 83 48 85-48z" stroke="#8dadf9" stroke-width="1.8" stroke-dasharray="4 5"/>
+  <g filter="url(#shade)">
+    <g transform="translate(200 66)"><use href="#cube" color="#4782ff"/></g>
+    <g transform="translate(144 115) scale(.86)"><use href="#cube" color="#c0d5ff"/></g>
+    <g transform="translate(256 115) scale(.86)"><use href="#cube" color="#c0d5ff"/></g>
+  </g>
+</svg>

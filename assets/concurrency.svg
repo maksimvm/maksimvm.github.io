@@ -1,0 +1,36 @@
+<svg width="400" height="183" viewBox="0 0 400 183" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="glow" r=".55" cy=".65">
+      <stop stop-color="#d8e6ff"/><stop offset="1" stop-color="#f5f8ff"/>
+    </radialGradient>
+    <pattern id="dots" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="12" cy="8" r=".82" fill="#9eb2e4" opacity=".38"/></pattern>
+    <linearGradient id="blue" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#759fff"/><stop offset=".45" stop-color="#386bff"/><stop offset="1" stop-color="#1539ef"/>
+    </linearGradient>
+    <linearGradient id="ice" x1=".2" y1="0" x2="1" y2="1">
+      <stop stop-color="#ffffff"/><stop offset="1" stop-color="#dfeaff"/>
+    </linearGradient>
+    <filter id="shade" x="-35%" y="-35%" width="180%" height="200%">
+      <feDropShadow dx="0" dy="9" stdDeviation="8" flood-color="#234dce" flood-opacity=".19"/>
+    </filter>
+  </defs>
+  <rect width="400" height="183" fill="url(#glow)"/>
+  <rect width="400" height="183" fill="url(#dots)"/>
+  <g transform="rotate(-6 190 90)" filter="url(#shade)">
+    <rect x="113" y="37" width="156" height="111" rx="15" fill="#123adb"/>
+    <rect x="113" y="34" width="156" height="111" rx="15" fill="url(#blue)" stroke="#82aeff" stroke-width="1.5"/>
+    <path d="M114 60H268" stroke="#fff" opacity=".3"/>
+    <g fill="#fff">
+      <circle cx="128" cy="47" r="3" opacity=".97"/><circle cx="138" cy="47" r="3" opacity=".68"/><circle cx="148" cy="47" r="3" opacity=".45"/>
+    </g>
+    <g stroke-linecap="round" stroke-width="5.6">
+      <path d="M132 76h22m10 0h42m-60 14h35m-35 14h19m11 0h24m-68 14h20" stroke="#f8fcff"/>
+      <path d="M217 76h22m-46 14h22m-51 28h20" stroke="#99caff"/>
+    </g>
+  </g>
+  <g transform="rotate(8 251 114)" filter="url(#shade)">
+    <rect x="211" y="82" width="81" height="67" rx="16" fill="#aec5f8"/>
+    <rect x="211" y="79" width="81" height="67" rx="16" fill="url(#ice)" stroke="#fff" stroke-width="2"/>
+    <path d="m237 104-10 9 10 9m29-18 10 9-10 9m-10-24-9 30" stroke="#2754ed" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
